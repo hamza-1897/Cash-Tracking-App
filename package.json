@@ -1,0 +1,13 @@
+{
+  "name": "Abu Bakar Traders",
+  "version": "1.0.0",
+  "description": "Full-stack cement distributor website",
+  "scripts": {
+    "start": "npm run backend",
+    "backend": "cd backend && npm install && npm run dev",
+    "frontend": "cd frontend && npm install && npm run dev",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "author": "Abu Bakar Traders",
+  "license": "MIT"
+}
